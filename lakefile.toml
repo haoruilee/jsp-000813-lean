@@ -1,0 +1,22 @@
+name = "jsp-000813-lean"
+version = "1.0.0"
+defaultTargets = ["JSP000813"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+warn.sorry = true
+
+[[require]]
+name = "FormalPapers"
+git = "https://github.com/google-deepmind/formal-papers"
+rev = "91adefe6461210c45db016e24d90cbff62062886"
+
+[[lean_lib]]
+name = "JSP000813"
+
+[[lean_lib]]
+name = "verification"
+globs = ["verification.*"]
