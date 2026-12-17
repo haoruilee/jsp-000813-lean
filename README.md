@@ -38,6 +38,8 @@ declarations, zero `@[megatheorem]` axioms, and zero `native_decide`.
 
 ## Build & Verification
 
+`lake exe cache get` invokes `FormalPapers`'s unified cache fetcher, hydrating prebuilt `.olean` caches for `mathlib`, `TauCeti`, and `FormalPapers` before compiling `JSP000813` from source:
+
 ```bash
 lake exe cache get
 lake build
@@ -55,6 +57,7 @@ lake exe axioms --root JSP000813
 
 ## Attribution & License
 
+- **Formalization author**: `@haoruilee` ([`haoruilee/jsp-000813-lean`](https://github.com/haoruilee/jsp-000813-lean)), created with AI coding-agent assistance under human direction and verification.
 - **Mathematical credit**: P. Erdős (`[Er61e]`, *Mat. Lapok* 12 (1961), 10–17; `[Er65b]`, 1965) and
   P. D. T. A. Elliott (`[El67b]`, *Acta Arith.* 13 (1967/68), 131–149); see also G. Martin and
   P. Pollack (`[MaPo11]`, *arXiv:1112.1175*).
