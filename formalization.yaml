@@ -1,0 +1,60 @@
+version: v0.4
+project:
+  name: 'JSP-000813: Average Least Prescribed Power Nonresidue Over Prime Moduli (Erdős #980)'
+  description: 'Unconditional Lean 4 formalization of both Elliott''s general k >= 2 theorem [El67b] and
+    Erdős''s explicit k = 2 theorem [Er61e] for Erdős Problem #980 (JSP-000813): the sum of least k-th
+    power nonresidues n_k(p) over primes p < x with p ≡ 1 (mod k) is asymptotic to c_k · x / log x with
+    c_k >= 2 / φ(k) > 0, and for k = 2 equals (sum_{i=0}^∞ p_i / 2^{i+1}) · x / log x.'
+  authors:
+  - haoruilee
+  responsible_maintainers:
+  - haoruilee
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11A15
+  - 11N37
+  - 68V20
+sources:
+- title: A problem of Erdős concerning power residue sums
+  authors:
+  - P. D. T. A. Elliott
+  type: paper
+  location: https://doi.org/10.4064/aa-13-2-131-149
+  relationship: formalizes
+  note: Acta Arith. 13 (1967/68), 131-149; proves the general k >= 2 theorem.
+- title: Remarks on number theory. I
+  authors:
+  - Paul Erdős
+  type: paper
+  location: https://www.erdosproblems.com/980
+  relationship: formalizes
+  note: Mat. Lapok 12 (1961), 10-17; proves the explicit k = 2 dyadic prime series.
+status:
+  scope: Complete unconditional proof for all k >= 2 and explicit k = 2 constant, matching FormalConjectures/ErdosProblems/980.lean
+    definitionally plus p <= x and prime-modulus mean-value bridges.
+  proof_commit: 9723f98e8e60507174d9ca48965a80a00018b601
+  toolchain: leanprover/lean4:v4.36.0
+  target_theorems:
+  - Erdos980.erdos_980
+  - Erdos980.erdos_980.variants.erdos_two
+  - Erdos980.leastNonresidue_two_three
+  - JSP000813.exists_tendsto_residueSum_mul_log_div
+  - JSP000813.tendsto_residueSum_two_mul_log_div
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    framework: AI coding agents under human direction and independent verification
+    prompting_notes: Directed, reviewed, and verified by @haoruilee; all target theorems are kernel-checked
+      with zero sorry, zero custom axioms, and zero native_decide.
+review:
+  status: Pre-submission mechanical verification completed (lean-verify audit.py, --trust=0, standard
+    axioms only); independent maintainer review pending.
