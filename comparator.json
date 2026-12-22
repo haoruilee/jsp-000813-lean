@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "JSP000813Palomar.fc_leastNonresidue_two_three",
+    "JSP000813Palomar.fc_erdos_980",
+    "JSP000813Palomar.fc_erdos_980_two",
+    "JSP000813Palomar.elliott_classical_primes_le",
+    "JSP000813Palomar.erdos_two_classical_odd_primes_le",
+    "JSP000813Palomar.elliott_average_over_prime_moduli",
+    "JSP000813Palomar.erdos_two_average_over_odd_primes"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
