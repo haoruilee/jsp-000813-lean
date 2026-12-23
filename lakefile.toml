@@ -14,10 +14,10 @@ name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"
 rev = "v4.36.0"
 
-[[require]]
+[[lean_lib]]
 name = "TauCeti"
-git = "https://github.com/TauCetiProject/TauCeti"
-rev = "d91980bdc255e6e50506be147ad9bcb88eb9fcc0"
+globs = ["TauCeti.*"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true, maxSynthPendingDepth = 1 }
 
 [[lean_lib]]
 name = "PaperLib"

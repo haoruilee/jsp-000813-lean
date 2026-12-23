@@ -57,3 +57,9 @@ together with Erdős's explicit $k = 2$ evaluation $\sum_{i=0}^\infty p_i / 2^{i
   variations on a theme of Erdős*, J. London Math. Soc. (2) **87** (2013), 22–42
   ([arXiv:1112.1175](https://arxiv.org/abs/1112.1175)). Reference for the explicit $k = 2$
   indexing formulation (1.1).
+
+### Vendored `TauCeti` Minimal Slice (`palomar-v4.36.0`)
+
+- **Source**: `https://github.com/TauCetiProject/TauCeti` at commit `d91980bdc255e6e50506be147ad9bcb88eb9fcc0`
+- **License**: Apache License 2.0 (full license text copied to `licenses/TauCeti-Apache-2.0.txt`)
+- **Scope**: **2,076** unmodified `.lean` files forming the exact transitive `TauCeti` import closure of `Solution` / `JSP000813` / `verification.SemanticBridge` (eliminating the full 33,922-file `TauCeti` repository dependency).
