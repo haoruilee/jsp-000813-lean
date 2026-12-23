@@ -6,7 +6,7 @@ public import Mathlib.Data.ZMod.Basic
 public import Mathlib.NumberTheory.PrimeCounting
 public import Mathlib.Order.Lattice.Nat
 public import Mathlib.Analysis.SpecialFunctions.Log.Basic
-public import verification.SemanticBridge
+import verification.SemanticBridge
 
 /-!
 # Proved Solution for JSP-000813 (Erdős Problem #980)
