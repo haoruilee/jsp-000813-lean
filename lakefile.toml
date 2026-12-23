@@ -10,9 +10,18 @@ maxSynthPendingDepth = 3
 warn.sorry = true
 
 [[require]]
-name = "FormalPapers"
-git = "https://github.com/google-deepmind/formal-papers"
-rev = "91adefe6461210c45db016e24d90cbff62062886"
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.36.0"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "d91980bdc255e6e50506be147ad9bcb88eb9fcc0"
+
+[[lean_lib]]
+name = "PaperLib"
+globs = ["PaperLib.*"]
 
 [[lean_lib]]
 name = "JSP000813"
